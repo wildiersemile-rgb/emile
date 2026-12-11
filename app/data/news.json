@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T23:11:56Z",
+ "generatedAt": "2026-12-11T23:13:35Z",
  "topics": [
   {
    "id": "football",
@@ -107,6 +107,14 @@
    "name": "Artificial intelligence",
    "items": [
     {
+     "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+     "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+     "source": "The Verge",
+     "tag": "",
+     "published": "2026-12-11T23:13:05Z"
+    },
+    {
      "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
      "summary": "Experts point the finger at AI for enabling rapid cyber disruption across multiple fronts, but Anthony Albanese’s government also does not escape blame.",
      "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
@@ -121,14 +129,6 @@
      "source": "The Verge",
      "tag": "",
      "published": "2026-12-11T13:00:00Z"
-    },
-    {
-     "title": "After outcry, Chamberlain decides it doesn’t own your data",
-     "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras.",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-     "source": "The Verge",
-     "tag": "",
-     "published": "2026-12-11T09:07:13Z"
     },
     {
      "title": "AI is about to bestow income inequality we’ve never seen before",
