@@ -1,0 +1,48 @@
+# Publishes the app, and rebuilds the news briefing every morning.
+name: Publish
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 4 * * *" # 05:17 in winter and 06:17 in summer, Belgian time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the briefing
+        continue-on-error: true # if every feed is down, yesterday's briefing stays online
+        run: python3 scripts/build_news.py
+      - name: Keep the briefing
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app/data/news.json
+          git diff --cached --quiet || git commit -m "Update briefing"
+          git push || echo "Not saved to the repository this time"
+      - name: Stamp the version
+        # Only app changes get a new version, so the daily briefing does not re-download the app.
+        run: |
+          version=$(find app -type f ! -path app/data/news.json -print0 | sort -z | xargs -0 sha256sum | sha256sum | cut -c1-12)
+          sed -i "s/__BUILD__/$version/" app/sw.js
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: app
+      - id: deploy
+        uses: actions/deploy-pages@v4

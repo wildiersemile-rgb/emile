@@ -1,0 +1,13 @@
+# Course material and personal data never go online
+/slides*/
+/quizzes/
+/backups/
+*.pptx
+*.docx
+*.xlsx
+*.pdf
+*.fit
+*.zip
+emile-backup-*.json
+__pycache__/
+.claude/settings.local.json
