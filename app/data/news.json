@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T23:01:34Z",
+ "generatedAt": "2026-12-11T23:07:28Z",
  "topics": [
   {
    "id": "football",
@@ -22,20 +22,20 @@
      "published": "2026-12-11T07:45:43Z"
     },
     {
-     "title": "En dat na beladen overstap van Timmy Simons: OH Leuven revancheert zich met zege bij KRC Genk",
-     "summary": "Wat zal deze overwinning zoet smaken. OH Leuven heeft KRC Genk geklopt met 0-2, drie weken nadat Timmy Simons de deur bij OHL had dichtgetrokken om de Limburgers te coachen.",
-     "url": "https://sporza.be/nl/matches/voetbal/jupiler-pro-league/2026-2027/regulier/14/krc-genk-oh-leuven-en-dat-na-beladen-overstap-van-timmy-simons-oh-leuven-revancheert-zich-met-zege-bij-krc-genk~1781872094196/",
+     "title": "\"We moeten daar niet flauw over doen\": Timmy Simons ziet verjaardagsfeest in rook opgaan bij Genk na Leuvense revanche",
+     "summary": "Een feestje om snel te vergeten voor Timmy Simons. Op zijn 50e verjaardag ging zijn Racing Genk op eigen veld met 0-2 onderuit tegen OH Leuven, de club waar hij drie weken geleden nog vertrok.",
+     "url": "https://sporza.be/nl/2026/12/11/-we-moeten-daar-niet-flauw-over-doen-timmy-simons-ziet-verjaardagsfeest-in-rook-opgaan-bij-genk-na-leuvense-revanche~1797028455940/",
      "source": "Sporza",
      "tag": "Jupiler Pro League",
-     "published": "2026-12-11T21:37:08.253000Z"
+     "published": "2026-12-11T23:01:38.275000Z"
     },
     {
-     "title": "Vincent Euvrard waarschuwt zijn spelers bij Standard voor bijzonder opvallende troef van Zulte Waregem",
-     "summary": "Standard trekt zaterdagavond naar de Gaverbeek voor de confrontatie met Zulte Waregem. Vincent Euvrard beseft dat zijn ploeg voor een bijzonder lastige opdracht staat.",
-     "url": "https://www.voetbalkrant.com/nieuws/2026-12-11/vincent-euvrard-waarschuwt-zijn-spelers-bij-standard-voor-bijzonder-opvallende-troef-van-zulte-waregem",
+     "title": "Dramatische avond voor KRC Genk: Tahirovic gaat onbegrijpelijk in de fout en OH Leuven profiteert optimaal",
+     "summary": "KRC Genk is er vrijdagavond niet in geslaagd om de drie punten thuis te houden tegen OH Leuven. De Limburgers speelden bijzonder weinig klaar en kregen in de slotfase het deksel op de neus.",
+     "url": "https://www.voetbalkrant.com/nieuws/2026-12-11/dramatische-avond-voor-krc-genk-tahirovic-gaat-onbegrijpelijk-in-de-fout-en-oh-leuven-profiteert-optimaal",
      "source": "Voetbalkrant",
      "tag": "Jupiler Pro League",
-     "published": "2026-12-11T09:30:00Z",
+     "published": "2026-12-11T09:38:00Z",
      "dateOnly": true
     },
     {
@@ -69,20 +69,20 @@
      "published": "2026-12-11T22:33:00Z"
     },
     {
-     "title": "UK economy stalls in October but overall growth robust",
-     "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
-     "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
-     "source": "BBC News",
-     "tag": "Europe",
-     "published": "2026-12-11T10:07:51Z"
-    },
-    {
      "title": "JPMorgan's glass pyramid would dwarf Canary Wharf's towers",
      "summary": "JPMorgan's planned London headquarters would be a giant glass pyramid, according to images shared with Euronews. The Canary Wharf tower would house up to 12,000 staff.",
      "url": "https://www.euronews.com/2026/12/11/jpmorgans-glass-pyramid-would-dwarf-canary-wharfs-towers",
      "source": "Euronews",
      "tag": "Europe",
      "published": "2026-12-11T13:57:47Z"
+    },
+    {
+     "title": "UK economy stalls in October but overall growth robust",
+     "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+     "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
+     "source": "BBC News",
+     "tag": "Europe",
+     "published": "2026-12-11T10:07:51Z"
     },
     {
      "title": "Deze familiale erfgenamen willen Bekaerts kip met de gouden eieren verkopen",
@@ -123,20 +123,20 @@
      "published": "2026-12-11T13:00:00Z"
     },
     {
-     "title": "OpenAI opent Chinees kantoor, waarschijnlijk voor aankoop van hardware",
-     "summary": "OpenAI heeft in China een kantoor geopend dat de hele toeleveringsketen voor het bedrijf in dat land sneller moet kunnen regelen. Het is onbekend wat OpenAI precies in China wil gaan doen, omdat ChatGPT daar verboden is.",
-     "url": "https://tweakers.net/nieuws/255550/openai-opent-chinees-kantoor-waarschijnlijk-voor-aankoop-van-hardware.html",
-     "source": "Tweakers",
-     "tag": "",
-     "published": "2026-12-11T17:42:38Z"
-    },
-    {
      "title": "After outcry, Chamberlain decides it doesn’t own your data",
      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras.",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
      "source": "The Verge",
      "tag": "",
      "published": "2026-12-11T09:07:13Z"
+    },
+    {
+     "title": "AI is about to bestow income inequality we’ve never seen before",
+     "summary": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines.",
+     "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+     "source": "The Guardian",
+     "tag": "",
+     "published": "2026-12-11T11:00:04Z"
     }
    ]
   },
@@ -163,5 +163,7 @@
    ]
   }
  ],
- "failed": []
+ "failed": [
+  "Tweakers: https://tweakers.net/feeds/nieuws.xml"
+ ]
 }
