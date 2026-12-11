@@ -9,6 +9,8 @@ const FILES = ['./', 'css/app.css', 'manifest.webmanifest', 'icons/icon-180.png'
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(SHELL)
     .then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' }))))
+    // Today's news too, so it is there offline after the very first visit. A failure here must not block the app.
+    .then(() => caches.open(DATA)).then((c) => c.add(new Request('data/news.json', { cache: 'reload' })).catch(() => {}))
     .then(() => self.skipWaiting()));
 });
 
