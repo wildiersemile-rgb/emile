@@ -1,12 +1,20 @@
 {
- "generatedAt": "2026-12-16T15:22:35Z",
+ "generatedAt": "2026-12-17T10:57:09Z",
  "topics": [
   {
    "id": "football",
    "name": "Men's football",
    "items": [
     {
-     "title": "Arsenal won Premier League in 2025-26 despite also heading top-tier injury table",
+     "title": "Beerschot zet straffe zegereeks voort tegen Club NXT, Jelle Vossen scoort eerste keer sinds zware blessure",
+     "summary": "Beerschot heeft voor de 13e keer op 14 wedstrijden gewonnen in de Challenger Pro League. Kind van de rekening woensdagavond was Club NXT.",
+     "url": "https://sporza.be/nl/matches/voetbal/challenger-pro-league/2026-2027/regulier/13/beerschot-club-nxt-beerschot-zet-straffe-zegereeks-voort-tegen-club-nxt-jelle-vossen-scoort-eerste-keer-sinds-zware-blessure~1781866863680/",
+     "source": "Sporza",
+     "tag": "Beerschot",
+     "published": "2026-12-16T21:01:45.734000Z"
+    },
+    {
+     "title": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table",
      "summary": "Mikel Arteta’s side had 102 injuries – 31 more than any side Chelsea (71 injuries) and Liverpool (65) made up top three Arsenal won last season’s Premier League despite also topping the injury table by a huge margin, a new report has found.",
      "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table",
      "source": "The Guardian",
@@ -14,28 +22,36 @@
      "published": "2026-12-16T15:00:42Z"
     },
     {
-     "title": "Newcastle United announce plan to build new stadium",
-     "summary": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo",
-     "source": "BBC Sport",
+     "title": "TNT keeps Premier League and Prem Rugby in UK but Champions League nears Paramount+ switch",
+     "summary": "Fans will need extra subscription for Champions League Skydance could show elite tournament on Channel 5 TNT Sports will continue to broadcast the Premier League and Prem Rugby in the UK next season after the channel’s acquisition by the US giant Paramount Skydance, but fans…",
+     "url": "https://www.theguardian.com/football/2026/dec/16/tnt-sports-premier-league-prem-rugby-champions-league-paramount",
+     "source": "The Guardian",
      "tag": "Premier League",
-     "published": "2026-12-16T13:03:29Z"
+     "published": "2026-12-16T15:36:32Z"
     },
     {
-     "title": "De saga duurt voort: na Club Brugge gaat ook Anderlecht in beroep tegen beslissing in zaak rond voetbal-Belgen",
-     "summary": "Na Club Brugge heeft ook Anderlecht beslist om de uitspraak van de Disciplinaire Raad over Club-Anderlecht (1-1) aan te vechten bij het BAS. Blauw-zwart vindt dat het wél recht heeft op een forfaitzege en dus twee extra punten in de stand.",
-     "url": "https://sporza.be/nl/2026/12/02/de-saga-duurt-voort-na-club-brugge-gaat-ook-anderlecht-in-beroep-tegen-beslissing-in-zaak-rond-voetbal-belgen~1796211939834/",
+     "title": "\"Ik ruik al geen bier meer\": KVK-fan die vorig weekend pijnlijke douche kreeg, wordt getrakteerd op goedmaker door dader",
+     "summary": "De jas is gewassen, de bierdouche goedgemaakt. Enkele dagen na het onfortuinlijke moment waarbij KV Kortrijk-speler Harrison Murray-Campbell een bal tegen een eigen supporter knalde, heeft de West-Vlaamse club een ludiek filmpje gelanceerd.",
+     "url": "https://sporza.be/nl/2026/12/16/-ik-ruik-al-geen-bier-meer-kvk-fan-die-vorig-weekend-pijnlijke-douche-kreeg-wordt-getrakteerd-op-goedmaker-door-dader~1797454188931/",
      "source": "Sporza",
      "tag": "Jupiler Pro League",
-     "published": "2026-12-16T14:45:39.377000Z"
+     "published": "2026-12-17T06:01:25.219000Z"
     },
     {
-     "title": "Benito Raman wordt woensdag, na nacht in cel, voorgeleid bij onderzoeksrechter in onderzoek naar gokpraktijken",
-     "summary": "Benito Raman is dinsdag opgepakt in een onderzoek naar gokpraktijken op sportwedstrijden. Bij de 32-jarige voetballer, die tot maandag nog onder contract lag bij KV Mechelen, is ook een huiszoeking gebeurd.",
-     "url": "https://sporza.be/nl/2026/12/15/benito-raman-wordt-woensdag-na-nacht-in-cel-voorgeleid-bij-onderzoeksrechter-in-onderzoek-naar-gokpraktijken~1797324855099/",
+     "title": "KV Kortrijk rouwt om clubicoon Ghislain Vergote, recordhouder qua aantal matchen in 1e klasse voor KVK",
+     "summary": "KV Kortrijk-clubicoon Ghislain Vergote is op 75-jarige leeftijd overleden. Dat laat KVK woensdag weten op zijn website.",
+     "url": "https://sporza.be/nl/2026/12/16/kv-kortrijk-rouwt-om-clubicoon-ghislain-vergote-recordhouder-qua-aantal-matchen-in-1e-klasse-voor-kvk~1797425476791/",
      "source": "Sporza",
      "tag": "Jupiler Pro League",
-     "published": "2026-12-16T06:07:29.267000Z"
+     "published": "2026-12-16T12:55:42.295000Z"
+    },
+    {
+     "title": "Mirakel zat er nooit in: OHL lijdt stevige (maar logische) nederlaag tegen Chelsea en moet Champions League verlaten",
+     "summary": "Het Champions League-verhaal van OH Leuven zit er definitief op. De Belgische landskampioen moest op de slotspeeldag rekenen op een mirakel om nog vijf plekjes te stijgen, maar lag al snel tegen het canvas.",
+     "url": "https://sporza.be/nl/matches/voetbal/2026-12/mirakel-zat-er-nooit-in-ohl-lijdt-stevige-maar-logische-nederlaag-tegen-chelsea-en-moet-champions-league-verlaten~1797235094947/",
+     "source": "Sporza",
+     "tag": "Champions League",
+     "published": "2026-12-16T21:51:08.133000Z"
     }
    ]
   },
@@ -44,52 +60,52 @@
    "name": "Finance and markets",
    "items": [
     {
-     "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-     "summary": "There is a seven-in-10 chance that the S&P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.",
-     "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+     "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
+     "summary": "A lot is going right for Micron and its stock lately. Thursday night's earnings will determine whether the streak can continue.",
+     "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
      "source": "CNBC",
      "tag": "United States",
-     "published": "2026-12-15T19:25:23Z"
+     "published": "2026-12-16T19:42:05Z"
     },
     {
-     "title": "Two battered silver miners are joining forces in a $2.6 billion deal. Here’s what it means for the beaten-down metal.",
-     "summary": "One of the world’s largest silver miners set plans to combine with another top-ten producer in a deal worth around $2.6 billion, after a year in which the stock prices of both have tumbled.",
-     "url": "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d",
+     "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+     "summary": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
+     "url": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a",
      "source": "MarketWatch",
      "tag": "United States",
-     "published": "2026-12-16T14:59:00Z"
+     "published": "2026-12-17T09:51:00Z"
     },
     {
-     "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-     "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-     "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
+     "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+     "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+     "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo",
      "source": "BBC News",
      "tag": "Europe",
-     "published": "2026-12-16T09:11:30Z"
+     "published": "2026-12-17T10:47:52Z"
     },
     {
-     "title": "What is happening to UK prices?",
-     "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-     "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo",
-     "source": "BBC News",
+     "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+     "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+     "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+     "source": "CNBC",
      "tag": "Europe",
-     "published": "2026-12-16T12:28:25Z"
+     "published": "2026-12-17T00:01:01Z"
     },
     {
-     "title": "Donderdag, klokslag 12u: livechat over Colruyt, Tessenderlo, Nvidia en meer",
-     "summary": "Onze experts Kurt Vansteeland (De Tijd) en Geert Smet (De Belegger) beantwoorden donderdag om 12 uur uw beleggersvragen in onze livechat over de markten.",
-     "url": "https://www.tijd.be/r/t/1/id/10709692",
+     "title": "Defensieve Bel20 moet weer even in het defensief",
+     "summary": "Nu farma en dranken weer even ‘out’ zijn omdat AI voor de binaire belegger weer ‘in’ is, hinkt de Bel20 achterop.",
+     "url": "https://www.tijd.be/r/t/1/id/10709800",
      "source": "De Tijd",
      "tag": "Belgium",
-     "published": "2026-12-16T13:02:40Z"
+     "published": "2026-12-17T10:27:02Z"
     },
     {
-     "title": "Cisco trekt donderdag stekker uit internetdienst in België, Cloudflare volgt in januari",
-     "summary": "Belgische gebruikers van de gratis internetdienst OpenDNS van Cisco dreigen vanaf donderdag geen websites of apps meer te kunnen laden. De Amerikaanse netwerkgigant trekt in ons land de stekker uit de dienst om een dwangsom te vermijden in een rechtszaak rond illegale voetbalstreams.",
-     "url": "https://www.tijd.be/r/t/1/id/10709700",
+     "title": "Home Invest countert ‘shortidee’ met stevige aandeleninkoop",
+     "summary": "Home Invest Belgium gaat maximaal 500.000 eigen aandelen inkopen. Daarmee zet de woningverhuurder een advies van Degroof Petercam om het aandeel te shorten een stevige hak.",
+     "url": "https://www.tijd.be/r/t/1/id/10709777",
      "source": "De Tijd",
      "tag": "Belgium",
-     "published": "2026-12-16T14:11:21Z"
+     "published": "2026-12-17T08:07:44Z"
     }
    ]
   },
@@ -97,6 +113,14 @@
    "id": "ai",
    "name": "Artificial intelligence",
    "items": [
+    {
+     "title": "Google scraps plan to force schools to allow AI summaries to use search",
+     "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).",
+     "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+     "source": "The Verge",
+     "tag": "",
+     "published": "2026-12-16T18:20:59Z"
+    },
     {
      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety.",
@@ -106,28 +130,20 @@
      "published": "2026-12-16T13:13:06Z"
     },
     {
-     "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
-     "summary": "Andy Burnham has promised agreement will be voluntary as the US expresses misgivings over regulations.",
-     "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+     "title": "Meta planned to scan and destroy books to train AI systems, documents show",
+     "summary": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books.",
+     "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
      "source": "The Guardian",
      "tag": "",
-     "published": "2026-12-15T21:42:25Z"
+     "published": "2026-12-16T18:39:55Z"
     },
     {
-     "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-     "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance.",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-     "source": "The Verge",
-     "tag": "",
-     "published": "2026-12-16T13:00:00Z"
-    },
-    {
-     "title": "Modernizing enterprise infrastructure for AI",
-     "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception.",
-     "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+     "title": "These 10 charts show what changed in AI in 2026",
+     "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
+     "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
      "source": "MIT Technology Review",
      "tag": "",
-     "published": "2026-12-16T13:30:00Z"
+     "published": "2026-12-17T09:40:09Z"
     }
    ]
   },
@@ -135,14 +151,6 @@
    "id": "tennis",
    "name": "Men's tennis",
    "items": [
-    {
-     "title": "Former tennis chief banned for 18 years for match-fixing",
-     "summary": "A former Croatian tennis chief helped a criminal network manipulate matches by allocating wildcards and arranging tournament schedules.",
-     "url": "https://www.bbc.co.uk/sport/tennis/articles/cwkgmj42dzp7o",
-     "source": "BBC Sport",
-     "tag": "",
-     "published": "2026-12-16T06:02:35Z"
-    },
     {
      "title": "“Een geweldige verrassing”: tennisser Alexander Blockx sluit sponsordeal met Red Bull, dat ook Remco Evenepoel en Wout van Aert steunt",
      "summary": "“Welkom bij de familie. Met een fris blikje Red Bull in zijn hand wordt Alexander Blockx (21) verwelkomd door het Oostenrijkse energiedrankje.",
@@ -155,6 +163,7 @@
   }
  ],
  "failed": [
-  "Tweakers: https://tweakers.net/feeds/nieuws.xml"
+  "Tweakers: https://tweakers.net/feeds/nieuws.xml",
+  "Voetbalkrant: https://www.voetbalkrant.com/rss"
  ]
 }
