@@ -1,41 +1,51 @@
 {
- "generatedAt": "2026-12-21T11:47:17Z",
+ "generatedAt": "2026-12-22T11:33:30Z",
  "topics": [
   {
    "id": "football",
    "name": "Men's football",
    "items": [
     {
-     "title": "Premier League: 10 talking points from the weekend’s action",
-     "summary": "Manchester United make life difficult for Arsenal, Gianluigi Donnarumma has a mare and Brighton eye title tilt.",
-     "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
+     "title": "Beladen derby tussen Beerschot en Lierse krijgt nog een stevig juridisch staartje",
+     "summary": "Lierse legt zich niet neer bij de straf die het Disciplinair Comité voor het Profvoetbal heeft uitgesproken naar aanleiding van de derby tegen Beerschot in september.",
+     "url": "https://www.voetbalkrant.com/nieuws/2026-12-21/beladen-derby-tussen-beerschot-en-lierse-krijgt-nog-een-stevig-juridisch-staartje",
+     "source": "Voetbalkrant",
+     "tag": "Beerschot",
+     "published": "2026-12-21T06:40:00Z",
+     "dateOnly": true
+    },
+    {
+     "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
+     "summary": "Emiliano Martínez made himself a lifelong villain with the Villans after saying the weather in Birmingham reminded him of a cemetery, but there is plenty of life in the Argentina goalkeeper’s old side.",
+     "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
      "source": "The Guardian",
      "tag": "Premier League",
-     "published": "2026-12-21T06:00:30Z"
+     "published": "2026-12-21T22:00:56Z"
     },
     {
-     "title": "Manchester United bottom of Premier League at Christmas after Arsenal resist barrage",
-     "summary": "Manchester United will be bottom of the table on Christmas Day and history shows that only four teams during the Premier League era have avoided relegation from this desperate position. Yet anybody who watched their second-half performance here will know there remains hope for them.",
-     "url": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report",
+     "title": "Premier League top scorers 2026-27: who is leading race for the golden boot?",
+     "summary": "Find out which of the English top-flight’s sharp shooters are firing their way up the goalscoring charts.",
+     "url": "https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot",
      "source": "The Guardian",
      "tag": "Premier League",
-     "published": "2026-12-20T18:46:41Z"
+     "published": "2026-12-21T22:07:51Z"
     },
     {
-     "title": "\"Club Brugge is morele winnaar\": Tom Boudeweel ziet blauw-zwart ontsnappen in topper en looft \"totaalprestatie\" van Anderlecht",
-     "summary": "Het was een topweekend in de Jupiler Pro League, met Union - Club Brugge (2-2) en Standard - Anderlecht (0-2). Tom Boudeweel was commentator bij de topper in Brussel en vond Club Brugge de gelukkigste partij.",
-     "url": "https://sporza.be/nl/2026/12/21/-club-brugge-is-morele-winnaar-tom-boudeweel-ziet-blauw-zwart-ontsnappen-in-topper-en-looft-totaalprestatie-van-anderlecht~1797841131259/",
-     "source": "Sporza",
-     "tag": "Jupiler Pro League",
-     "published": "2026-12-21T08:56:27.821000Z"
-    },
-    {
-     "title": "Marc Degryse is vernietigend voor spelers van Standard en spaart werkelijk niemand",
-     "summary": "Marc Degryse heeft na de verloren Clasico bijzonder weinig medelijden met Standard. De analist vindt dat de overwinning tegen Club Brugge enkele weken geleden een verkeerd beeld heeft gecreëerd van de kwaliteiten van de Luikse spelersgroep.",
-     "url": "https://www.voetbalkrant.com/nieuws/2026-12-21/marc-degryse-is-vernietigend-voor-spelers-van-standard-en-spaart-werkelijk-niemand",
+     "title": "Zulte Waregem heeft eveneens een reus op het oog als vervanger voor Ementa",
+     "summary": "Zulte Waregem houdt rekening met een mogelijk vertrek van Anosike Ementa tijdens de wintermercato. Essevee heeft zelfs al een mogelijke vervanger op het oog.",
+     "url": "https://www.voetbalkrant.com/nieuws/2026-12-22/zulte-waregem-heeft-eveneens-een-reus-op-het-oog-als-vervanger-voor-ementa",
      "source": "Voetbalkrant",
      "tag": "Jupiler Pro League",
-     "published": "2026-12-21T11:00:00Z",
+     "published": "2026-12-22T10:20:00Z",
+     "dateOnly": true
+    },
+    {
+     "title": "Benito Raman over schokkende nacht in cel na arrestatie: \"Ik mocht naar het ziekenhuis\"",
+     "summary": "Benito Raman heeft voor het eerst gereageerd op zijn arrestatie in het kader van een gokonderzoek. De voormalige aanvaller van KV Mechelen werd een week geleden opgepakt en moest de nacht in de cel doorbrengen.",
+     "url": "https://www.voetbalkrant.com/nieuws/2026-12-22/benito-raman-over-schokkende-nacht-in-cel-na-arrestatie-ik-mocht-naar-het-ziekenhuis",
+     "source": "Voetbalkrant",
+     "tag": "Jupiler Pro League",
+     "published": "2026-12-22T11:03:00Z",
      "dateOnly": true
     }
    ]
@@ -45,52 +55,52 @@
    "name": "Finance and markets",
    "items": [
     {
-     "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
-     "summary": "Slowing U.S. population growth, rising retirements and artificial-intelligence layoffs put a durable and simple investing strategy in peril, a new report warns.",
-     "url": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f",
+     "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+     "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+     "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+     "source": "CNBC",
+     "tag": "United States",
+     "published": "2026-12-22T05:53:00Z"
+    },
+    {
+     "title": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
+     "summary": "A record high may come in 2027, but here’s why investors should not try and time the market.",
+     "url": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12",
      "source": "MarketWatch",
      "tag": "United States",
-     "published": "2026-12-21T11:21:00Z"
+     "published": "2026-12-22T11:02:00Z"
     },
     {
-     "title": "Citadel Securities dodged the AI stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
-     "summary": "The market maker attributes stronger underlying fundamentals and more favorable valuations to the bullish outlook.",
-     "url": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095",
-     "source": "MarketWatch",
-     "tag": "United States",
-     "published": "2026-12-21T11:08:00Z"
-    },
-    {
-     "title": "Europe got tough on China in 2026. But is it ready to pay the price?",
-     "summary": "After years of divisions over China, the EU found a common resolve in 2026 to confront Beijing’s trade practices. The test in 2027 will be whether Europe can stay united when the economic costs of standing up to China become apparent.",
-     "url": "https://www.euronews.com/2026/12/21/europe-got-tough-on-china-in-2026-but-is-it-ready-to-pay-the-price",
-     "source": "Euronews",
-     "tag": "Europe",
-     "published": "2026-12-21T06:06:47Z"
-    },
-    {
-     "title": "We're optimistic about the new Spanish government",
-     "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-     "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo",
+     "title": "UK government borrows less than expected in November",
+     "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+     "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
      "source": "BBC News",
      "tag": "Europe",
-     "published": "2026-12-21T00:27:51Z"
+     "published": "2026-12-22T10:32:49Z"
     },
     {
-     "title": "Cyberexperts beleven ‘nightmare before Christmas’: ‘We beginnen met bang hartje aan vakantie’",
-     "summary": "Nu een ongeziene golf van hackings over België rolt, kreunen cybersecurityteams onder een loodzware druk om hun bedrijf of organisatie te beschermen tegen digitale aanvallen. Dat leidt niet alleen tot operationele risico’s.",
-     "url": "https://www.tijd.be/r/t/1/id/10709695",
-     "source": "De Tijd",
-     "tag": "Belgium",
-     "published": "2026-12-21T11:08:16Z"
+     "title": "Germany 'a bit out of training' but no case for restructuring, says economy minister",
+     "summary": "Industrial AI, defence start-ups and nuclear rethink: Katherina Reiche explains to Euronews how Germany can regain economic strength and why the EU should ease off regulation.",
+     "url": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister",
+     "source": "Euronews",
+     "tag": "Europe",
+     "published": "2026-12-22T10:10:28Z"
     },
     {
-     "title": "Aandeel Bnode krijgt tikje na cyberaanval",
-     "summary": "Op het einde van een rotjaar heeft het aandeel Bnode maandagochtend een nieuwe tik gekregen. Op Euronext Brussel dook het aandeel aanvankelijk 5 procent lager.",
-     "url": "https://www.tijd.be/r/t/1/id/10710178",
+     "title": "Melexis op pechstrook van Brusselse kerstrally",
+     "summary": "De Brusselse beurs geniet van een kerstrally. Melexis is het Asterix-dorp in de Bel20 dat weigert mee te doen.",
+     "url": "https://www.tijd.be/r/t/1/id/10710317",
      "source": "De Tijd",
      "tag": "Belgium",
-     "published": "2026-12-21T10:02:34Z"
+     "published": "2026-12-22T11:06:10Z"
+    },
+    {
+     "title": "Wereldhave-CEO Storm stapt op",
+     "summary": "Matthijs Storm, de CEO van Wereldhave en Wereldhave Belgium, stapt op bij de beursgenoteerde uitbater van winkel- en kantoorvastgoed. Het bedrijf zoekt een opvolger tegen de jaarlijkse aandeelhoudersvergadering van volgend jaar.",
+     "url": "https://www.tijd.be/r/t/1/id/10710307",
+     "source": "De Tijd",
+     "tag": "Belgium",
+     "published": "2026-12-22T07:37:41Z"
     }
    ]
   },
@@ -99,35 +109,68 @@
    "name": "Artificial intelligence",
    "items": [
     {
-     "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-     "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task.",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-     "source": "The Verge",
-     "tag": "",
-     "published": "2026-12-21T02:03:04Z"
-    },
-    {
-     "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-     "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-     "source": "The Verge",
-     "tag": "",
-     "published": "2026-12-20T11:59:15Z"
-    },
-    {
-     "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-     "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches.",
-     "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+     "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+     "summary": "Software that promised to streamline has delivered confusion, pressure and privacy concerns.",
+     "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
      "source": "The Guardian",
      "tag": "",
-     "published": "2026-12-20T14:00:07Z"
+     "published": "2026-12-22T11:00:03Z"
+    },
+    {
+     "title": "AI in science: 5 existential questions, answered",
+     "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
+     "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+     "source": "MIT Technology Review",
+     "tag": "",
+     "published": "2026-12-22T10:00:00Z"
+    },
+    {
+     "title": "Why biologists sense an AI reckoning ahead",
+     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.",
+     "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+     "source": "MIT Technology Review",
+     "tag": "",
+     "published": "2026-12-21T19:26:41Z"
+    },
+    {
+     "title": "Anthropic debuts new models with controversial restrictions on AI research",
+     "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+     "source": "The Verge",
+     "tag": "",
+     "published": "2026-12-21T19:00:00Z"
     }
    ]
   },
   {
    "id": "tennis",
    "name": "Men's tennis",
-   "items": []
+   "items": [
+    {
+     "title": "Draper enters qualifying for Australian Open",
+     "summary": "Britain's Jack Draper enters Australian Open qualifying, having missed out on a main-draw place because of his injury struggles.",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/ckjwwd26806xo",
+     "source": "BBC Sport",
+     "tag": "",
+     "published": "2026-12-22T09:24:50Z"
+    },
+    {
+     "title": "Second challenge to Wimbledon tennis site expansion dismissed by court of appeal",
+     "summary": "Greater London Authority is allowing All England Tennis Club to near-triple size with Wimbledon Park development.",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/21/second-challenge-wimbledon-tennis-expansion-dismissed-court-of-appeal",
+     "source": "The Guardian",
+     "tag": "",
+     "published": "2026-12-21T16:54:05Z"
+    },
+    {
+     "title": "The Protect College Sports Act protects just about everyone except the athletes",
+     "summary": "Congress has handed the NCAA sweeping protections while denying the athletes who generate billions of dollars of its wealth a meaningful say in their working conditions.",
+     "url": "https://www.theguardian.com/sport/2026/dec/21/protect-college-sports-act-ncaa-athletes-rights-pay-transfers",
+     "source": "The Guardian",
+     "tag": "",
+     "published": "2026-12-21T13:00:37Z"
+    }
+   ]
   }
  ],
  "failed": [
