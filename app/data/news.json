@@ -1,50 +1,42 @@
 {
- "generatedAt": "2026-12-23T11:27:23Z",
+ "generatedAt": "2026-12-24T11:27:12Z",
  "topics": [
   {
    "id": "football",
    "name": "Men's football",
    "items": [
     {
-     "title": "Beladen derby tussen Beerschot en Lierse krijgt nog een stevig juridisch staartje",
-     "summary": "Lierse legt zich niet neer bij de straf die het Disciplinair Comité voor het Profvoetbal heeft uitgesproken naar aanleiding van de derby tegen Beerschot in september.",
-     "url": "https://www.voetbalkrant.com/nieuws/2026-12-21/beladen-derby-tussen-beerschot-en-lierse-krijgt-nog-een-stevig-juridisch-staartje",
+     "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
+     "summary": "Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends.",
+     "url": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
+     "source": "The Guardian",
+     "tag": "Premier League",
+     "published": "2026-12-24T10:00:07Z"
+    },
+    {
+     "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+     "summary": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired.",
+     "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+     "source": "The Guardian",
+     "tag": "Premier League",
+     "published": "2026-12-24T10:00:03Z"
+    },
+    {
+     "title": "Barcelona betaalde 8,5 miljoen euro aan Club Brugge: Catalaanse pers maakt balans op",
+     "summary": "Jesse Bisiwu ruilde Club Brugge afgelopen zomer in voor FC Barcelona, dat liefst 8,5 miljoen euro op tafel legde voor de jonge Belg. Een halfjaar later maakt de Catalaanse pers een tussentijdse balans op.",
+     "url": "https://www.voetbalkrant.com/nieuws/2026-12-24/barcelona-betaalde-85-miljoen-euro-aan-club-brugge-catalaanse-pers-maakt-balans-op",
      "source": "Voetbalkrant",
-     "tag": "Beerschot",
-     "published": "2026-12-21T06:40:00Z",
+     "tag": "Jupiler Pro League",
+     "published": "2026-12-24T10:45:00Z",
      "dateOnly": true
     },
     {
-     "title": "Miles better? The running data that could help Premier League teams go the distance",
-     "summary": "Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents.",
-     "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
-     "source": "The Guardian",
-     "tag": "Premier League",
-     "published": "2026-12-22T19:00:11Z"
-    },
-    {
-     "title": "What happens to a club’s academy after an unexpected promotion to the Premier League?",
-     "summary": "The top flight is the promised land for fans, but it can be the end of the road for young players trying to break through.",
-     "url": "https://www.theguardian.com/sport/2026/dec/22/club-academy-unexpected-promotion-premier-league-ipswich-luton",
-     "source": "The Guardian",
-     "tag": "Premier League",
-     "published": "2026-12-22T14:00:04Z"
-    },
-    {
-     "title": "Benito Raman zonder filter over nacht in cel, paniekaanval en gokonderzoek: “Tien uur lang naar het plafond gestaard op een matras die stinkt naar pis en kak”",
-     "summary": "Benito Raman (32) zal zich nooit verstoppen. Een week nadat hij werd opgepakt, spreekt de ex-speler van KV Mechelen voor het eerst.",
-     "url": "https://www.hln.be/voetbal/benito-raman-zonder-filter-over-nacht-in-cel-paniekaanval-en-gokonderzoek-tien-uur-lang-naar-het-plafond-gestaard-op-een-matras-die-stinkt-naar-pis-en-kak~a101ba1a/",
-     "source": "HLN",
-     "tag": "Jupiler Pro League",
-     "published": "2026-12-22T10:49:00Z"
-    },
-    {
-     "title": "Club Brugge heeft een financiële voorsprong die stilaan hallucinante proporties aanneemt: de cijfers",
-     "summary": "Club Brugge heeft financieel een voorsprong opgebouwd waar de Belgische concurrentie voorlopig alleen maar van kan dromen. Terwijl het sportief de voorbije periode wat moeilijker loopt, presenteert blauw-zwart bijzonder indrukwekkende cijfers.",
-     "url": "https://www.voetbalkrant.com/nieuws/2026-12-23/club-brugge-heeft-een-financiele-voorsprong-die-stilaan-hallucinante-proporties-aanneemt-de-cijfers",
+     "title": "Opvolger Clement bekend: oude bekende van Anderlecht",
+     "summary": "Norwich City staat op het punt Jon Dahl Tomasson aan te stellen als interimcoach. De Deen moet de afwezigheid van Philippe Clement opvangen nadat onze landgenoot bekendmaakte dat hij pancreaskanker heeft.",
+     "url": "https://www.voetbalkrant.com/nieuws/2026-12-24/opvolger-clement-bekend-oude-bekende-van-anderlecht",
      "source": "Voetbalkrant",
      "tag": "Jupiler Pro League",
-     "published": "2026-12-23T11:20:00Z",
+     "published": "2026-12-24T10:27:00Z",
      "dateOnly": true
     }
    ]
@@ -54,52 +46,52 @@
    "name": "Finance and markets",
    "items": [
     {
-     "title": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
-     "summary": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days, and the trading day before, were removed.",
-     "url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc",
+     "title": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
+     "summary": "The Federal Reserve will lean dovish sooner than markets think. That’s bullish for precious metals.",
+     "url": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49",
      "source": "MarketWatch",
      "tag": "United States",
-     "published": "2026-12-23T11:16:00Z"
+     "published": "2026-12-24T10:37:00Z"
     },
     {
-     "title": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
-     "summary": "Artificial intelligence plus physical robotics is going to be responsible for 40% of the world’s gross domestic product by 2040 and generate around $25 trillion in profits is the sensational forecast by the founder and chief executive of Japan’s SoftBank, Masayoshi San.",
-     "url": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a",
+     "title": "Kourtney Kardashian and Travis Barker’s $43 million property portfolio",
+     "summary": "Kourtney Kardashian is gearing up to sell her vitamin and supplement brand, Lemme, in a deal reportedly worth $1 billion.",
+     "url": "https://www.marketwatch.com/story/kourtney-kardashian-and-travis-barkers-43-million-property-portfolio-2f63f125",
      "source": "MarketWatch",
      "tag": "United States",
-     "published": "2026-12-23T10:58:00Z"
+     "published": "2026-12-24T09:59:00Z"
     },
     {
-     "title": "Germany 'a bit out of training' but no case for restructuring, says economy minister",
-     "summary": "Industrial AI, defence start-ups and nuclear rethink: Katherina Reiche explains to Euronews how Germany can regain economic strength and why the EU should ease off regulation.",
-     "url": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister",
+     "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
+     "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+     "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+     "source": "BBC News",
+     "tag": "Europe",
+     "published": "2026-12-24T11:22:53Z"
+    },
+    {
+     "title": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
+     "summary": "The Italian-French group EssilorLuxottica is acquiring New Look Vision Group, a Canadian retailer with revenues of €380 million and nearly 500 stores.",
+     "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store",
      "source": "Euronews",
      "tag": "Europe",
-     "published": "2026-12-22T10:10:28Z"
+     "published": "2026-12-24T07:27:33Z"
     },
     {
-     "title": "Commerzbank CEO to step down amid takeover by UniCredit",
-     "summary": "Commerzbank chief executive Bettina Orlopp and three other board members are set to step down amid Italian rival UniCredit's takeover of Germany's second-largest private bank.",
-     "url": "https://www.euronews.com/2026/12/22/commerzbank-ceo-to-step-down-amid-takeover-by-unicredit",
-     "source": "Euronews",
-     "tag": "Europe",
-     "published": "2026-12-22T09:44:20Z"
-    },
-    {
-     "title": "Nu marktenchat over ASML, chipaandelen en meerwaardetaks",
-     "summary": "Ook tijdens deze kerstweek beantwoorden onze experts uw vragen over de markten tijdens een livechat. Volg mee of stel uw vraag.",
-     "url": "https://www.tijd.be/r/t/1/id/10710355",
+     "title": "Internationaal Ruimtestation krijgt dringend kerstherstel",
+     "summary": "Twee van de zeven astronauten die in het Internationaal Ruimtestation zitten, beginnen om 13 uur Belgische tijd aan een ruimtewandeling. Een van de koelsystemen van het ISS is kapot en moet dringend hersteld worden.",
+     "url": "https://www.tijd.be/r/t/1/id/10710588",
      "source": "De Tijd",
      "tag": "Belgium",
-     "published": "2026-12-23T11:06:54Z"
+     "published": "2026-12-24T11:18:33Z"
     },
     {
-     "title": "Beleggers sturen ‘Belgiëpremie’ weer boven vol procentpunt",
-     "summary": "De Belgische rente is naar 4,26 procent gestegen, waardoor het renteverschil met Duitsland meer dan een vol procentpunt bedraagt.",
-     "url": "https://www.tijd.be/r/t/1/id/10710430",
+     "title": "Sofina stapt in Indiase specialist in elektrische scooters Bounce",
+     "summary": "De Belgische holding Sofina is de grootste investeerder bij een kapitaalronde van Bounce, een Indiase aanbieder van elektrische tweewielers. Het is de tweede investering van de Boël-holding deze week en de tweede in India.",
+     "url": "https://www.tijd.be/r/t/1/id/10710581",
      "source": "De Tijd",
      "tag": "Belgium",
-     "published": "2026-12-23T07:55:28Z"
+     "published": "2026-12-24T09:39:27Z"
     }
    ]
   },
@@ -108,36 +100,36 @@
    "name": "Artificial intelligence",
    "items": [
     {
-     "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-     "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions.",
-     "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+     "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+     "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections.",
+     "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
      "source": "The Guardian",
      "tag": "",
-     "published": "2026-12-23T10:23:24Z"
+     "published": "2026-12-24T07:00:54Z"
     },
     {
-     "title": "This $99 phone has a vibe-codable OS",
-     "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software.",
-     "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+     "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+     "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions. The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
      "source": "The Verge",
      "tag": "",
-     "published": "2026-12-23T10:39:56Z"
+     "published": "2026-12-24T10:50:37Z"
     },
     {
-     "title": "AI in science: 5 existential questions, answered",
-     "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
-     "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+     "title": "AI is giving people an extreme case of future shock",
+     "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
+     "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
      "source": "MIT Technology Review",
      "tag": "",
-     "published": "2026-12-22T10:00:00Z"
+     "published": "2026-12-24T10:00:00Z"
     },
     {
-     "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-     "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations.",
-     "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-     "source": "The Guardian",
+     "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+     "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+     "source": "The Verge",
      "tag": "",
-     "published": "2026-12-23T10:03:28Z"
+     "published": "2026-12-23T16:07:21Z"
     }
    ]
   },
@@ -146,20 +138,20 @@
    "name": "Men's tennis",
    "items": [
     {
-     "title": "Santillan given record ban for doping offences",
-     "summary": "Japan's Akira Santillan receives a record seven-year suspension by the International Tennis Integrity Agency for doping offences.",
-     "url": "https://www.bbc.co.uk/sport/tennis/articles/c3j44dgpv5p2o",
-     "source": "BBC Sport",
+     "title": "The 2026 sports time capsule: 20 stories we want to remember",
+     "summary": "Fried chicken, stolen towels, bonfires and ice socks: We seal our time capsule with the best sporting tales of 2026.",
+     "url": "https://www.theguardian.com/sport/2026/dec/24/the-2026-sports-time-capsule-20-stories-we-want-to-remember",
+     "source": "The Guardian",
      "tag": "",
-     "published": "2026-12-23T07:40:33Z"
+     "published": "2026-12-24T06:00:55Z"
     },
     {
-     "title": "Trotman succeeds Smith as GB's Davis Cup captain",
-     "summary": "James Trotman succeeds the long-serving Leon Smith as Great Britain's Davis Cup captain.",
-     "url": "https://www.bbc.co.uk/sport/tennis/articles/c6lyy7zwykpvo",
-     "source": "BBC Sport",
+     "title": "Ooit finalist in de Davis Cup, nu zet Joris De Loore (33) punt achter tenniscarrière",
+     "summary": "Joris De Loore bergt zijn tennisracket op. De 33-jarige speler schopte het in 2017 met België tot de finale van de Davis Cup, maar zag zijn carrière ook afgeremd worden door blessures.",
+     "url": "https://sporza.be/nl/2026/12/23/ooit-finalist-in-de-davis-cup-nu-zet-joris-de-loore-33-punt-achter-tenniscarriere~1798032954264/",
+     "source": "Sporza",
      "tag": "",
-     "published": "2026-12-22T14:00:39Z"
+     "published": "2026-12-23T13:47:13.817000Z"
     }
    ]
   }
