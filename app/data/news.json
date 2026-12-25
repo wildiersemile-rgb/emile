@@ -1,43 +1,51 @@
 {
- "generatedAt": "2026-12-24T11:27:12Z",
+ "generatedAt": "2026-12-25T11:30:10Z",
  "topics": [
   {
    "id": "football",
    "name": "Men's football",
    "items": [
     {
-     "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
-     "summary": "Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends.",
-     "url": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
-     "source": "The Guardian",
-     "tag": "Premier League",
-     "published": "2026-12-24T10:00:07Z"
-    },
-    {
-     "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
-     "summary": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired.",
-     "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
-     "source": "The Guardian",
-     "tag": "Premier League",
-     "published": "2026-12-24T10:00:03Z"
-    },
-    {
-     "title": "Barcelona betaalde 8,5 miljoen euro aan Club Brugge: Catalaanse pers maakt balans op",
-     "summary": "Jesse Bisiwu ruilde Club Brugge afgelopen zomer in voor FC Barcelona, dat liefst 8,5 miljoen euro op tafel legde voor de jonge Belg. Een halfjaar later maakt de Catalaanse pers een tussentijdse balans op.",
-     "url": "https://www.voetbalkrant.com/nieuws/2026-12-24/barcelona-betaalde-85-miljoen-euro-aan-club-brugge-catalaanse-pers-maakt-balans-op",
+     "title": "Beerschot slikt opnieuw miljoenenverlies, maar Japanners geven belangrijk signaal",
+     "summary": "Beerschot heeft het boekjaar 2025-2026 afgesloten met een nettoverlies van 4,53 miljoen euro. Dat is bijna één miljoen euro meer dan een jaar eerder.",
+     "url": "https://www.voetbalkrant.com/nieuws/2026-12-24/beerschot-slikt-opnieuw-miljoenenverlies-maar-japanners-geven-belangrijk-signaal",
      "source": "Voetbalkrant",
-     "tag": "Jupiler Pro League",
-     "published": "2026-12-24T10:45:00Z",
+     "tag": "Beerschot",
+     "published": "2026-12-24T00:00:00Z",
      "dateOnly": true
     },
     {
-     "title": "Opvolger Clement bekend: oude bekende van Anderlecht",
-     "summary": "Norwich City staat op het punt Jon Dahl Tomasson aan te stellen als interimcoach. De Deen moet de afwezigheid van Philippe Clement opvangen nadat onze landgenoot bekendmaakte dat hij pancreaskanker heeft.",
-     "url": "https://www.voetbalkrant.com/nieuws/2026-12-24/opvolger-clement-bekend-oude-bekende-van-anderlecht",
+     "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+     "summary": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford.",
+     "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+     "source": "The Guardian",
+     "tag": "Premier League",
+     "published": "2026-12-24T18:00:30Z"
+    },
+    {
+     "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+     "summary": "The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists.",
+     "url": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
+     "source": "The Guardian",
+     "tag": "Premier League",
+     "published": "2026-12-25T08:00:48Z"
+    },
+    {
+     "title": "Hij was de grote zomeraankoop, maar voormalig Club Brugge-talent staat mogelijk alweer voor een vertrek",
+     "summary": "Club Brugge deed afgelopen zomer uitstekende zaken met de verkoop van Yanis Musuayi. Zonder ooit een officiële minuut voor de Brugse hoofdmacht te hebben gespeeld, leverde de jonge aanvaller blauw-zwart drie miljoen euro op.",
+     "url": "https://www.voetbalkrant.com/nieuws/2026-12-25/hij-was-de-grote-zomeraankoop-maar-voormalig-club-brugge-talent-staat-mogelijk-alweer-voor-een-vertrek",
      "source": "Voetbalkrant",
      "tag": "Jupiler Pro League",
-     "published": "2026-12-24T10:27:00Z",
+     "published": "2026-12-25T11:30:00Z",
      "dateOnly": true
+    },
+    {
+     "title": "Vitor Bruno hoopt dat Anderlecht zijn flow niet verliest aan de kersttafel: \"Als team en als club kunnen we nog veel beter\"",
+     "summary": "Bij Anderlecht is de sfeer met deze kerstdagen meer dan sereen. Paars-wit is de jongste weken op dreef en hoopt 2026 zondag in schoonheid af te sluiten tegen STVV.",
+     "url": "https://sporza.be/nl/2026/12/24/vitor-bruno-hoopt-dat-anderlecht-zijn-flow-niet-verliest-aan-de-kersttafel-als-team-en-als-club-kunnen-we-nog-veel-beter~1798114659108/",
+     "source": "Sporza",
+     "tag": "Jupiler Pro League",
+     "published": "2026-12-24T12:37:10.370000Z"
     }
    ]
   },
@@ -46,52 +54,44 @@
    "name": "Finance and markets",
    "items": [
     {
-     "title": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
-     "summary": "The Federal Reserve will lean dovish sooner than markets think. That’s bullish for precious metals.",
-     "url": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49",
-     "source": "MarketWatch",
+     "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+     "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+     "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+     "source": "CNBC",
      "tag": "United States",
-     "published": "2026-12-24T10:37:00Z"
+     "published": "2026-12-24T16:34:28Z"
     },
     {
-     "title": "Kourtney Kardashian and Travis Barker’s $43 million property portfolio",
-     "summary": "Kourtney Kardashian is gearing up to sell her vitamin and supplement brand, Lemme, in a deal reportedly worth $1 billion.",
-     "url": "https://www.marketwatch.com/story/kourtney-kardashian-and-travis-barkers-43-million-property-portfolio-2f63f125",
+     "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
+     "summary": "Friday, Dec. 25, will see plenty of closures for the holiday.",
+     "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4",
      "source": "MarketWatch",
      "tag": "United States",
-     "published": "2026-12-24T09:59:00Z"
+     "published": "2026-12-24T21:00:00Z"
     },
     {
-     "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
+     "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
      "source": "BBC News",
      "tag": "Europe",
-     "published": "2026-12-24T11:22:53Z"
+     "published": "2026-12-24T15:28:06Z"
     },
     {
-     "title": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
-     "summary": "The Italian-French group EssilorLuxottica is acquiring New Look Vision Group, a Canadian retailer with revenues of €380 million and nearly 500 stores.",
-     "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store",
-     "source": "Euronews",
-     "tag": "Europe",
-     "published": "2026-12-24T07:27:33Z"
-    },
-    {
-     "title": "Internationaal Ruimtestation krijgt dringend kerstherstel",
-     "summary": "Twee van de zeven astronauten die in het Internationaal Ruimtestation zitten, beginnen om 13 uur Belgische tijd aan een ruimtewandeling. Een van de koelsystemen van het ISS is kapot en moet dringend hersteld worden.",
-     "url": "https://www.tijd.be/r/t/1/id/10710588",
+     "title": "Recuperatie deel dubbele Belgisch-Franse roerende voorheffing mogelijk tot 2029",
+     "summary": "De val van de federale regering vertraagt de invoering van een nieuw dubbelbelastingverdrag met Frankrijk. Daardoor kunnen beleggers langer een deel van de dubbele Belgisch-Franse dividendbelasting terugvorderen.",
+     "url": "https://www.tijd.be/r/t/1/id/10710649",
      "source": "De Tijd",
      "tag": "Belgium",
-     "published": "2026-12-24T11:18:33Z"
+     "published": "2026-12-24T20:24:02Z"
     },
     {
-     "title": "Sofina stapt in Indiase specialist in elektrische scooters Bounce",
-     "summary": "De Belgische holding Sofina is de grootste investeerder bij een kapitaalronde van Bounce, een Indiase aanbieder van elektrische tweewielers. Het is de tweede investering van de Boël-holding deze week en de tweede in India.",
-     "url": "https://www.tijd.be/r/t/1/id/10710581",
+     "title": "Proximus en TotalEnergies waarschuwen na cyberincident: ‘Wees waakzaam voor phishing’",
+     "summary": "Proximus en TotalEnergies werden de voorbije dagen elk het slachtoffer van een afzonderlijk cyberincident. Beide bedrijven raden klanten aan om extra waakzaam te zijn voor pogingen tot oplichting.",
+     "url": "https://www.tijd.be/r/t/1/id/10710651",
      "source": "De Tijd",
      "tag": "Belgium",
-     "published": "2026-12-24T09:39:27Z"
+     "published": "2026-12-24T20:43:51Z"
     }
    ]
   },
@@ -100,20 +100,12 @@
    "name": "Artificial intelligence",
    "items": [
     {
-     "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
-     "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections.",
-     "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-     "source": "The Guardian",
-     "tag": "",
-     "published": "2026-12-24T07:00:54Z"
-    },
-    {
-     "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-     "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions. The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+     "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+     "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
      "source": "The Verge",
      "tag": "",
-     "published": "2026-12-24T10:50:37Z"
+     "published": "2026-12-24T18:00:00Z"
     },
     {
      "title": "AI is giving people an extreme case of future shock",
@@ -124,12 +116,20 @@
      "published": "2026-12-24T10:00:00Z"
     },
     {
-     "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-     "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+     "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+     "summary": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell.",
+     "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+     "source": "The Guardian",
+     "tag": "",
+     "published": "2026-12-25T05:00:45Z"
+    },
+    {
+     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+     "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
      "source": "The Verge",
      "tag": "",
-     "published": "2026-12-23T16:07:21Z"
+     "published": "2026-12-24T13:08:03Z"
     }
    ]
   },
@@ -138,20 +138,20 @@
    "name": "Men's tennis",
    "items": [
     {
-     "title": "The 2026 sports time capsule: 20 stories we want to remember",
-     "summary": "Fried chicken, stolen towels, bonfires and ice socks: We seal our time capsule with the best sporting tales of 2026.",
-     "url": "https://www.theguardian.com/sport/2026/dec/24/the-2026-sports-time-capsule-20-stories-we-want-to-remember",
-     "source": "The Guardian",
+     "title": "Draper will not make injury comeback in Australia",
+     "summary": "Jack Draper decides against making a January comeback from injury at Australian Open.",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do",
+     "source": "BBC Sport",
      "tag": "",
-     "published": "2026-12-24T06:00:55Z"
+     "published": "2026-12-24T18:41:07Z"
     },
     {
-     "title": "Ooit finalist in de Davis Cup, nu zet Joris De Loore (33) punt achter tenniscarrière",
-     "summary": "Joris De Loore bergt zijn tennisracket op. De 33-jarige speler schopte het in 2017 met België tot de finale van de Davis Cup, maar zag zijn carrière ook afgeremd worden door blessures.",
-     "url": "https://sporza.be/nl/2026/12/23/ooit-finalist-in-de-davis-cup-nu-zet-joris-de-loore-33-punt-achter-tenniscarriere~1798032954264/",
-     "source": "Sporza",
+     "title": "Emotionele brief over “gemartelde vader in Saoedi-Arabië” houdt tennistoppers in Six Kings Slam niet tegen: winnaar casht 5,6 miljoen euro",
+     "summary": "Veiligheidsrisico of niet: zondag start in Riyad de eerder in oktober uitgestelde Six Kings Slam met zes wereldtennistoppers, Carlos Alcaraz op kop.",
+     "url": "https://www.hln.be/tennis/emotionele-brief-over-gemartelde-vader-in-saoedi-arabie-houdt-tennistoppers-in-six-kings-slam-niet-tegen-winnaar-casht-5-6-miljoen-euro~a2c75674/",
+     "source": "HLN",
      "tag": "",
-     "published": "2026-12-23T13:47:13.817000Z"
+     "published": "2026-12-24T18:45:00Z"
     }
    ]
   }
