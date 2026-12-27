@@ -1,52 +1,50 @@
 {
- "generatedAt": "2026-12-26T10:57:45Z",
+ "generatedAt": "2026-12-27T11:09:03Z",
  "topics": [
   {
    "id": "football",
    "name": "Men's football",
    "items": [
     {
-     "title": "Hoe gaat het half jaar na verkeersagressie en coma met ex-voetballer Beerschot, Lierse, Lokeren en Beveren?",
-     "summary": "Karel Snoeckx is nog steeds aan het revalideren na een zwaar geval van verkeersagressie van afgelopen zomer. Dat hij nog onder de levenden is, is echter wel een meevaller.",
-     "url": "https://www.voetbalkrant.com/nieuws/2026-12-25/de-derde-helft-hoe-gaat-het-half-jaar-na-verkeersagressie-en-coma-met-ex-voetballer-beerschot-lierse-lokeren-en-beveren",
+     "title": "Ex-speler Genk, Beerschot en éénmalig Rode Duivel: \"Vreemd als ze je coach noemen\"",
+     "summary": "Herinnert u zich Derrick Tshimanga nog? De voormalige verdediger hing vorige zomer zijn schoenen aan de haak en voelt zich intussen helemaal in zijn sas in zijn nieuwe rol.",
+     "url": "https://www.voetbalkrant.com/nieuws/2026-12-26/ex-speler-genk-beerschot-en-eenmalig-rode-duivel-vreemd-als-ze-je-coach-noemen",
      "source": "Voetbalkrant",
      "tag": "Beerschot",
-     "published": "2026-12-25T07:30:00Z",
+     "published": "2026-12-26T01:40:00Z",
      "dateOnly": true
     },
     {
-     "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
-     "summary": "Crackdown closes loophole that allows companies with no UK licence to work with top-tier football clubs.",
-     "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
+     "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+     "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
+     "source": "BBC Sport",
+     "tag": "Premier League",
+     "published": "2026-12-26T21:16:32Z"
+    },
+    {
+     "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+     "summary": "For Gianluigi Donnarumma the consolation was that Manchester City won and his latest error was not a gamechanger after all.",
+     "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
      "source": "The Guardian",
      "tag": "Premier League",
-     "published": "2026-12-26T09:00:17Z"
+     "published": "2026-12-26T22:11:36Z"
     },
     {
-     "title": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
-     "summary": "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope.",
-     "url": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
-     "source": "The Guardian",
-     "tag": "Premier League",
-     "published": "2026-12-25T17:00:00Z"
-    },
-    {
-     "title": "Johan Boskamp is onder de indruk en spreekt zich uit over titelkansen van Anderlecht",
-     "summary": "Anderlecht heeft de wind weer in de zeilen. Met twaalf op twaalf zonder tegengoal in eigen land en slechts één nederlaag in de laatste tien competitiewedstrijden zijn de resultaten opvallend beter.",
-     "url": "https://www.voetbalkrant.com/nieuws/2026-12-26/johan-boskamp-is-onder-de-indruk-en-spreekt-zich-uit-over-titelkansen-van-anderlecht",
-     "source": "Voetbalkrant",
+     "title": "Ondanks gouden zaak in titelstrijd houdt Union de voeten op de grond: \"We verdienen de leidersplaats, maar we zijn nog nergens\"",
+     "summary": "Terwijl Club Brugge 2026 met een zuur gevoel afsloot, dook Union de eindejaarsperiode in met een brede smile. De competitieleider pakte ook bij Standard de volle buit en profiteerde zo optimaal van het puntenverlies van de blauw-zwarte titelrivaal.",
+     "url": "https://sporza.be/nl/2026/12/27/ondanks-gouden-zaak-in-titelstrijd-houdt-union-de-voeten-op-de-g~1798327184053/",
+     "source": "Sporza",
      "tag": "Jupiler Pro League",
-     "published": "2026-12-26T10:00:00Z",
-     "dateOnly": true
+     "published": "2026-12-27T07:15:42.146000Z"
     },
     {
-     "title": "\"Ik lig er soms nog wakker van\": de keuze die de carrière van Obbi Oulare fnuikte",
-     "summary": "Obbi Oulare is vandaag actief in de jeugdopleiding van Union Saint-Gilloise, waar hij zijn ervaringen doorgeeft aan jonge Brusselaars. De ex-spits blikt ook terug op de moeilijke momenten uit een carrière die verre van rechtlijnig verliep.",
-     "url": "https://www.voetbalkrant.com/nieuws/2026-12-26/ik-lig-er-soms-nog-wakker-van-de-keuze-die-de-carriere-van-obbi-oulare-fnuikte",
-     "source": "Voetbalkrant",
+     "title": "Wat nu, Club Brugge? Een blik op de drie prangende vraagstukken waar blauw-zwart het nieuwe jaar mee intrekt",
+     "summary": "Woelig eindejaar bij Club Brugge. Na het pijnlijke puntenverlies trekt de landskampioen met veel vraagtekens richting 2027.",
+     "url": "https://sporza.be/nl/2026/12/26/wat-nu-club-brugge-een-blik-op-de-drie-prangende-vraagstukken-waar-blauw-zwart-het-nieuwe-jaar-mee-intrekt~1798310166508/",
+     "source": "Sporza",
      "tag": "Jupiler Pro League",
-     "published": "2026-12-26T09:30:00Z",
-     "dateOnly": true
+     "published": "2026-12-26T23:35:10.444000Z"
     }
    ]
   },
@@ -55,12 +53,36 @@
    "name": "Finance and markets",
    "items": [
     {
+     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+     "summary": "“I cannot get my head around spending.”",
+     "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b",
+     "source": "MarketWatch",
+     "tag": "United States",
+     "published": "2026-12-26T19:15:00Z"
+    },
+    {
      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053",
      "source": "MarketWatch",
      "tag": "United States",
-     "published": "2026-12-25T20:30:00Z"
+     "published": "2026-12-26T18:45:00Z"
+    },
+    {
+     "title": "Leerplatform Blackboard blijft tot minstens zondagavond onbeschikbaar",
+     "summary": "Het digitale leerplatform Blackboard blijft na een veiligheidsincident wereldwijd minstens tot zondagavond buiten gebruik. Duizenden Belgische studenten kunnen daardoor midden in de blokperiode niet bij een deel van hun studiemateriaal.",
+     "url": "https://www.tijd.be/r/t/1/id/10710711",
+     "source": "De Tijd",
+     "tag": "Belgium",
+     "published": "2026-12-27T07:46:07Z"
+    },
+    {
+     "title": "Hackers stelen klantengegevens bij HelloFresh met behulp van AI",
+     "summary": "De Duitse maaltijdboxenreus HelloFresh is het slachtoffer geworden van een cyberaanval. Hackers hebben met behulp van artificiële intelligentie toegang gekregen tot klantengegevens van verschillende merken van de groep, die ook in België actief is.",
+     "url": "https://www.tijd.be/r/t/1/id/10710696",
+     "source": "De Tijd",
+     "tag": "Belgium",
+     "published": "2026-12-26T10:26:58Z"
     }
    ]
   },
@@ -69,20 +91,12 @@
    "name": "Artificial intelligence",
    "items": [
     {
-     "title": "From AI crash to El Niño: five threats to the global economy in 2027",
-     "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability.",
-     "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+     "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+     "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption?",
+     "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
      "source": "The Guardian",
      "tag": "",
-     "published": "2026-12-26T08:00:16Z"
-    },
-    {
-     "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-     "summary": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House.",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
-     "source": "The Guardian",
-     "tag": "",
-     "published": "2026-12-25T15:10:36Z"
+     "published": "2026-12-26T11:00:22Z"
     }
    ]
   },
@@ -93,8 +107,6 @@
   }
  ],
  "failed": [
-  "De Tijd: https://www.tijd.be/rss/markten_live.xml",
-  "De Tijd: https://www.tijd.be/rss/ondernemen.xml",
   "Tweakers: https://tweakers.net/feeds/nieuws.xml"
  ]
 }
