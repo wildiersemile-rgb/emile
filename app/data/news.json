@@ -1,50 +1,50 @@
 {
- "generatedAt": "2026-12-30T11:51:13Z",
+ "generatedAt": "2026-12-31T12:17:38Z",
  "topics": [
   {
    "id": "football",
    "name": "Men's football",
    "items": [
     {
-     "title": "Beerschot kondigt ingrijpende verandering aan",
-     "summary": "Het gaat Beerschot absoluut voor de wind sportief gezien. De promotie naar de Jupiler Pro League?",
-     "url": "https://www.voetbalkrant.com/nieuws/2026-12-30/beerschot-kondigt-ingrijpende-verandering-aan",
+     "title": "Op het Kiel spreken ze nu over Kinpoudou Olympisch Stadion: Beerschot-supporters reageren",
+     "summary": "Beerschot is op sportief gebied een machine geworden in de Challenger Pro League. Zonder inzinking in 2027 stevent het af op de promotie naar de hoogste klasse en ook commercieel dient een en ander mee te evolueren.",
+     "url": "https://www.voetbalkrant.com/nieuws/2026-12-31/op-het-kiel-spreken-ze-nu-over-kinpoudou-olympisch-stadion-beerschot-supporters-reageren",
      "source": "Voetbalkrant",
      "tag": "Beerschot",
-     "published": "2026-12-30T11:50:00Z",
+     "published": "2026-12-31T07:27:00Z",
      "dateOnly": true
     },
     {
-     "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
-     "summary": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo",
-     "source": "BBC Sport",
+     "title": "Premier League top scorers 2026-27: who is leading race for the golden boot?",
+     "summary": "Find out which of the English top-flight’s sharp shooters are firing their way up the goalscoring charts.",
+     "url": "https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot",
+     "source": "The Guardian",
      "tag": "Premier League",
-     "published": "2026-12-29T20:00:14Z"
+     "published": "2026-12-31T00:08:03Z"
     },
     {
-     "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
-     "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o",
-     "source": "BBC Sport",
+     "title": "January transfer window 2027: what every Premier League club wants",
+     "summary": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go.",
+     "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+     "source": "The Guardian",
      "tag": "Premier League",
-     "published": "2026-12-29T23:23:18Z"
+     "published": "2026-12-31T07:00:46Z"
     },
     {
-     "title": "Anderlecht naar Marokko, Club Brugge naar Marbella en slechts drie thuisblijvers: dit zijn de plannen van de eersteklassers tijdens de winterstop",
-     "summary": "De Jupiler Pro League geniet even van een winterslaap. Of eerder een dutje, want enkele dagen na Nieuwjaar vliegen onze eersteklassers er opnieuw in.",
-     "url": "https://www.hln.be/jupiler-pro-league/anderlecht-naar-marokko-club-brugge-naar-marbella-en-slechts-drie-thuisblijvers-dit-zijn-de-plannen-van-de-eersteklassers-tijdens-de-winterstop~accdcf01/",
-     "source": "HLN",
-     "tag": "Jupiler Pro League",
-     "published": "2026-12-30T05:06:00Z"
-    },
-    {
-     "title": "\"Het zegt niet alles, maar wel iets\": het straffe succesverhaal van databedrijf achter Union, dat heel Europa inpalmt",
-     "summary": "Kan er in het nieuwe jaar wel een ploeg Union afstoppen? De Brusselaars staan autoritair aan de leiding in de Belgische competitie zonder een nederlaag.",
-     "url": "https://sporza.be/nl/2026/12/28/-het-zegt-niet-alles-maar-wel-iets-het-straffe-succesverhaal-van-databedrijf-achter-union-dat-heel-europa-inpalmt~1798475647616/",
+     "title": "Slechts 5 van de 18 trainers blijven nog overeind: de trainerswals in de Jupiler Pro League",
+     "summary": "Trainer zijn, het is een ondankbare stiel, en niet in het minst in België. De Jupiler Pro League had al een slechte reputatie wat betreft de duurzaamheid van het trainersambt en de voorbije weken maakte onze competitie die reputatie meer dan waar.",
+     "url": "https://sporza.be/nl/2026/11/10/slechts-5-van-de-18-trainers-blijven-nog-overeind-de-trainerswals-in-de-jupiler-pro-league~1794309647467/",
      "source": "Sporza",
      "tag": "Jupiler Pro League",
-     "published": "2026-12-29T10:15:20.842000Z"
+     "published": "2026-12-31T09:34:06.065000Z"
+    },
+    {
+     "title": "POLL - Het onbegrip is erg groot: Sporza-surfer vindt ontslag van Ivan Leko bij Club Brugge de foute beslissing",
+     "summary": "Net iets meer dan een jaar heeft Ivan Leko het uitgezongen bij Club Brugge. Daarmee doet hij beter dan 5 van zijn 6 recentste voorgangers.",
+     "url": "https://sporza.be/nl/2026/12/30/poll-het-onbegrip-is-erg-groot-sporza-surfer-vindt-ontslag-van-ivan-leko-bij-club-brugge-de-foute-beslissing~1798639548899/",
+     "source": "Sporza",
+     "tag": "Jupiler Pro League",
+     "published": "2026-12-30T20:35:00Z"
     }
    ]
   },
@@ -53,36 +53,44 @@
    "name": "Finance and markets",
    "items": [
     {
-     "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-     "summary": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
-     "url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+     "title": "Prediction market traders are split on rate outlook for 2027",
+     "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+     "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
      "source": "CNBC",
      "tag": "United States",
-     "published": "2026-12-29T14:51:07Z"
+     "published": "2026-12-30T19:47:49Z"
     },
     {
-     "title": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
-     "summary": "Tom Lee forecast the Federal Reserve becoming neutral in 2027 before starting to loosen monetary policy.",
-     "url": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3",
+     "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
+     "summary": "Wall Street sees SpaceX as more an AI infrastructure company than a rocket-launch company — and that’s a good thing for the stock.",
+     "url": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1",
      "source": "MarketWatch",
      "tag": "United States",
-     "published": "2026-12-30T11:47:00Z"
+     "published": "2026-12-31T12:00:00Z"
     },
     {
-     "title": "Colruyt: mind the gap(s)",
-     "summary": "Terwijl de Europese beurzen een achtste winstdag op rij realiseerden, moest de Bel20 even afhaken. Colruyt won terrein.",
-     "url": "https://www.tijd.be/r/t/1/id/10710880",
-     "source": "De Tijd",
-     "tag": "Belgium",
-     "published": "2026-12-29T16:39:31Z"
+     "title": "Five trade battles that will define EU-US relations in 2027",
+     "summary": "From digital regulation and semiconductor exports to steel tariffs, wine and drug prices, five unresolved disputes threaten to reignite transatlantic trade tensions in 2027.",
+     "url": "https://www.euronews.com/2026/12/31/five-trade-battles-that-will-define-eu-us-relations-in-2027",
+     "source": "Euronews",
+     "tag": "Europe",
+     "published": "2026-12-31T06:02:49Z"
     },
     {
-     "title": "Vastgoedmarkt koelt af maar prijzen trekken zich er niets van aan",
-     "summary": "Door de hogere rente werden in het vierde kwartaal 7,7 procent minder woningen verkocht in vergelijking met een jaar geleden. Toch werden huizen over heel 2026 3,6 procent duurder, met een gemiddelde prijs die in Vlaanderen zelfs de kaap van 400.000 euro rondde.",
-     "url": "https://www.tijd.be/r/t/1/id/10710890",
+     "title": "België telde in 2026 recordaantal starters",
+     "summary": "In België zijn dit jaar bijna 143.000 nieuwe bedrijven opgericht. Dat is een record, maar dat cijfer verbergt een brozer geworden bedrijfsleven, zegt de bedrijfsinformatiegroep GraydonCreditsafe in haar jaarrapport voor 2026.",
+     "url": "https://www.tijd.be/r/t/1/id/10711069",
      "source": "De Tijd",
      "tag": "Belgium",
-     "published": "2026-12-30T04:00:00Z"
+     "published": "2026-12-31T12:04:33Z"
+    },
+    {
+     "title": "Brusselse beurs schittert in Europa met klim van 23 procent",
+     "summary": "Een belegging in een Bel20-mandje leverde afgelopen jaar 23 procent winst op, zonder rekening te houden met dividenden en belastingen. Daarmee behoort de Brusselse beurs tot de Europese top.",
+     "url": "https://www.tijd.be/r/t/1/id/10710971",
+     "source": "De Tijd",
+     "tag": "Belgium",
+     "published": "2026-12-31T04:00:00Z"
     }
    ]
   },
@@ -91,36 +99,36 @@
    "name": "Artificial intelligence",
    "items": [
     {
-     "title": "A guide to Congress’ big plans for Big Tech",
-     "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.",
-     "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-     "source": "The Verge",
-     "tag": "",
-     "published": "2026-12-29T13:00:00Z"
-    },
-    {
-     "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
-     "summary": "Microsoft AI CEO Mustafa Suleyman predicts a major ‘loss of control’ incident as advanced agents start operating from laptops by July.",
-     "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+     "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+     "summary": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’",
+     "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
      "source": "The Guardian",
      "tag": "",
-     "published": "2026-12-30T11:46:55Z"
+     "published": "2026-12-30T19:53:28Z"
     },
     {
-     "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-     "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos.",
-     "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+     "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+     "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
      "source": "The Verge",
      "tag": "",
-     "published": "2026-12-30T11:00:48Z"
+     "published": "2026-12-30T14:28:47Z"
     },
     {
-     "title": "AI agents could be tasked with running disinformation drives, experts warn",
-     "summary": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible.",
-     "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+     "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+     "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape.",
+     "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
      "source": "The Guardian",
      "tag": "",
-     "published": "2026-12-30T08:00:16Z"
+     "published": "2026-12-31T12:00:50Z"
+    },
+    {
+     "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+     "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia.",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+     "source": "The Verge",
+     "tag": "",
+     "published": "2026-12-30T13:00:00Z"
     }
    ]
   },
@@ -129,12 +137,12 @@
    "name": "Men's tennis",
    "items": [
     {
-     "title": "The best sports photos of 2026 and the stories behind them",
-     "summary": "From Erling Haaland smacking an opponent in the face to a boxer’s missing toupee, here’s our annual wrap of the best images – with commentary from the photographers.",
-     "url": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
-     "source": "The Guardian",
+     "title": "Musetti beats Djokovic for £5.7m Six Kings win",
+     "summary": "Italian Lorenzo Musetti beats veteran Novak Djokovic to win £5.7m in the Six Kings Slam exhibition tournament in Riyadh.",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o",
+     "source": "BBC Sport",
      "tag": "",
-     "published": "2026-12-30T08:00:15Z"
+     "published": "2026-12-30T22:49:42Z"
     }
    ]
   }
